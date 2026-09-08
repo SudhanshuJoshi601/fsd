@@ -31,7 +31,8 @@ const promise2 = new Promise((resolve, reject) => {
             id : 281,
             username : "John jones"
         })
-    } else {
+    } 
+    else {
         reject(new Error("Data not fetched"));
     }
 });
