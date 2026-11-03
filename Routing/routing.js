@@ -8,7 +8,7 @@ const server = http.createServer((req, res) => {
     //console.log(req.url);
     //res.end('Hello from Server');
     
-
+  
     if (req.url === '/') {
         res.end(homepage.replace("{{title}}", "Home Page"));
     }
