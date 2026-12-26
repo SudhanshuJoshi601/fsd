@@ -1,0 +1,20 @@
+{
+  "name": "employee",
+  "version": "1.0.0",
+  "description": "employee management system",
+  "homepage": "https://github.com/SudhanshuJoshi601/fsd#readme",
+  "bugs": {
+    "url": "https://github.com/SudhanshuJoshi601/fsd/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SudhanshuJoshi601/fsd.git"
+  },
+  "license": "ISC",
+  "author": "Sudhanshu Joshi",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
